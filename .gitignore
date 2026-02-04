@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Mac
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Project Artifacts (Generated Data)
+data/models/
+data/logs/
+data/plots/
+
+# Large/Binary Files
+*.zip
+*.tar.gz
